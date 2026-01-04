@@ -1,0 +1,71 @@
+/* Navbar background */
+.custom-navbar {
+  background: linear-gradient(90deg, #4f46e5, #9333ea);
+  padding: 10px 20px;
+}
+
+/* Logo */
+.logo-circle {
+  width: 38px;
+  height: 38px;
+  background: #ffffff;
+  color: #4f46e5;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+/* App name */
+.app-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: #e0e7ff;
+  font-weight: 500;
+  margin: 0 8px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* User section */
+.user-section {
+  color: #ffffff;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Logout button */
+.btn-outline-light {
+  border-color: #ffffff;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #4f46e5;
+}
+
+/* Mobile spacing */
+@media (max-width: 991px) {
+  .user-section {
+    margin-top: 10px;
+    justify-content: center;
+  }
+
+  .navbar-nav .nav-link {
+    text-align: center;
+  }
+}

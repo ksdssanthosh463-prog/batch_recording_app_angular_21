@@ -1,0 +1,54 @@
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    
+    <!-- Logo + App Name -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <div class="logo-circle">BM</div>
+      <span class="app-name">Batch Management</span>
+    </a>
+
+    <!-- Toggle button (mobile) -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      
+      <!-- Center Nav Tabs -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" routerLinkActive="active"
+  [routerLink]="'/dashboard'">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#" [routerLink]="'/batch'">Batches</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Students</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Reports</a>
+        </li>
+      </ul>
+
+      <!-- User Info + Logout -->
+      <div class="d-flex align-items-center user-section">
+        <span class="user-name">Hi, {{loginData?.fullName}}</span>
+        <button class="btn btn-outline-light btn-sm ms-3" 
+        (click)="logout()">
+          Logout
+        </button>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+<router-outlet></router-outlet>
